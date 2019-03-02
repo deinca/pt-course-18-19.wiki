@@ -1,12 +1,12 @@
 After to make a Competitieve analyses I decide to invent a concept and sketch an idea. With this idea I can have a direction and inspiration for what type or soort features I need for my Dating app.
 
 ## Persona
-Naam: Jan Velden 
-Leeftijd: 25
-Woonplaats: Amsterdam
-Hobby’s: Zingen
-Status: Artist
-Doel: Zoveel connecties bouwen  gemeenschappelijke artiesten of producenten
+* Name: Jan Velden
+* Age: 25
+* Residence: Amsterdam
+* Hobbies: Singing
+* Status: Artist
+* Aim: So many connections build common artists or producers
 ![A young guy with sunglasses](https://github.com/Loquino/pt-course-18-19/blob/master/Sources/fineas-gavre-1120985-unsplash.jpg)
 
 ## Style guide
